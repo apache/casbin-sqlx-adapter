@@ -41,7 +41,7 @@ exclude = ["*.db", "*.db-wal", "*.db-shm"]
 name = "sqlx_adapter"
 
 [dependencies]
-casbin = { version = "2.1.0", default-features = false }
+casbin = { version = "3.0.0", default-features = false }
 sqlx = { version = "0.9", default-features = false, features = ["macros"] }
 async-trait = "0.1.51"
 
